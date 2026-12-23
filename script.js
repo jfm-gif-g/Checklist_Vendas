@@ -211,7 +211,7 @@ function handleFormChanges() {
     }
     mostrar('divTipoEmpresa', t === 'CNPJ');
     mostrar('divFinanciamento', g('pgtoFinanciamento').checked);
-    mostrar('divTerceiroAvista', g('pgtoAvista').checked);
+    // mostrar('divTerceiroAvista', g('pgtoAvista').checked);
     mostrar('divMultaIpva', tr);
     mostrar('divTerceiroUsado', tr);
     const campoNome = g('nomeCliente');
